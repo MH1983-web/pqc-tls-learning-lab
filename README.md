@@ -1,4 +1,4 @@
-# Post Quantum Cryptography Learning Roadmap
+# Post-Quantum Cryptography & Hybrid TLS Learning Roadmap
 
 This roadmap takes you from basic cryptography to a professional PQC migration assessment and a reproducible portfolio experiment. It is designed for your cybersecurity background, beginner Python skills, and Apple Silicon Mac. Work at your own pace; the suggested 12-week schedule assumes 4–6 hours each week. Repeat a stage until its milestone is met.
 
@@ -162,3 +162,19 @@ Use these checkpoints without looking at the notes first. Write your answers, th
 - [OpenSSL documentation](https://docs.openssl.org/)
 
 Standards and provider support evolve. Check the latest official documentation, errata and release notes before implementing or making a compliance claim.
+
+## Explore related public projects
+
+Choose by the task you want to practise. Each project documents its own prerequisites, evidence and limitations.
+
+| Project | What you can do |
+|---|---|
+| [Learn Kali tools](https://github.com/MH1983-web/kali-linux-hands-on-labs) | 18 tool guides, 8 local labs and repeatable checks |
+| [Analyse saved security evidence](https://github.com/MH1983-web/aidid-security-research-toolkit) | Offline Python SOC analysis and synthetic practice |
+| [Practise Linux recovery](https://github.com/MH1983-web/aidid-linux-recovery-verifier) | Selected-file recovery, rollback and scoped verification |
+| [Learn AI training freelance work](https://github.com/MH1983-web/ai-training-freelance-starter-kit) | Annotation, response evaluation and an offline workbook |
+| [Clean CSV files privately](https://github.com/MH1983-web/csv-rescue) | A free browser app that works locally |
+| [Fix Kali VM connectivity](https://github.com/MH1983-web/-kali-network-recovery-example-) | A Windows-host and VirtualBox diagnosis guide |
+| [Plan a VirtualBox lab](https://github.com/MH1983-web/virtualbox-network-playbook) | Networking choices, snapshots and verification |
+
+Found this useful? Star or share the project, and open an issue if a beginner step is unclear. Include the exact step, expected result and actual result using fictional data. Never post credentials, customer material or private repository content.
